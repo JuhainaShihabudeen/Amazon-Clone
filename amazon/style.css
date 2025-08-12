@@ -1,0 +1,49 @@
+*{
+    margin:0px;
+    font-family:Arial;
+    border:border-box;
+}
+
+.navbar{
+    height:60px;
+    width:100%;
+    background-color: #0F1111;    
+    color:white;
+    display:flex;
+    align-items: center;
+    
+}
+.nav-logo{
+height: 50px;
+    width:100px;
+}
+.logo{
+    
+    background-size: cover; 
+    background-image: url("images/amazon_logo.png");
+    height:50px;
+    width: 100%;
+}
+.border{
+    border:solid transparent 1.5px;
+}
+.border:hover{
+    border:solid 1.5px;
+}
+.nav-address{
+    height: 50px;
+    width:90px;
+    align-items:center;
+}
+#deliver{
+    font-size: 12px;
+    color: #CCCCCC;
+    
+}
+#india{
+   font-size: 14px;
+}
+.add-icon{
+    display:flex;
+    align-items:center;
+}
