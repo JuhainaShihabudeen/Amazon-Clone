@@ -255,7 +255,7 @@ ul a{
 .foot-panel3{
     background-color: #222f3D;
     color:white;
-    border:solid white 0.5px;
+    border-top:solid grey 0.1px;
     height:70px;
     display: flex;
     justify-content: center;
